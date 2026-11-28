@@ -3,7 +3,8 @@
 
 **Created by DIY Elektronics**
 
-<!-- PROJECT PHOTO: Add your dashboard picture here later -->
+<img width="1280" height="720" alt="2026-11-28_10-53-19" src="https://github.com/user-attachments/assets/5c9bfb66-3340-4d4f-90ce-3d9b4c95c893" />
+
 <!-- Upload your image to GitHub, then replace this comment with: -->
 <!-- ![INTERNET CONTROL CENTER](images/internet-control-center.jpg) -->
 
